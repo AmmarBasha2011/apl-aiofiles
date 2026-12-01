@@ -1,0 +1,20 @@
+{
+  "name": "aiofiles",
+  "package": "aiofiles",
+  "version": "1.0.0",
+  "title": "مكتبة aiofiles — ملفات غير متزامنة للغة APL",
+  "description": "ملفات غير متزامنة. كلمات عربية للغة APL تلف حزمة aiofiles.",
+  "entry": "aiofiles_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aiofiles"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aiofiles"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aiofiles"
+}
